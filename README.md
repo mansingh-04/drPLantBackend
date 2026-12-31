@@ -1,6 +1,8 @@
 # 🌿 Dr Plant – Intelligent Care for Your Green Friends  
 *A smart, AI-powered plant management system that helps users track, analyze, and care for their plants with ease.*
 
+> 🔧 **This is the backend API.** Frontend: [`Dr.Plant`](https://github.com/mansingh-04/Dr.Plant) · Live app: https://dr-plant-one.vercel.app
+
 ---
 
 ## 📌 Overview
